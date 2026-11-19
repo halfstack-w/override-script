@@ -1,0 +1,461 @@
+# Clash override configuration
+# Version: 1.6.7
+# Author: wanghewei
+# Updated: 2026-11-19
+# Rule source: https://github.com/blackmatrix7/ios_rule_script
+# Routing: LAN / overrides -> services -> China domains / IPs -> Global -> MATCH
+
+# 策略组：保留媒体、AI、电报、游戏、Google 的独立出口选择。
+proxy-groups:
+  - name: Spotify
+    icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Spotify.png
+    type: select
+    proxies:
+      - India Nodes
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: GlobalMedia
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ForeignMedia.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+      - Streaming Nodes
+  - name: AIGC
+    icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/OpenAI.png
+    type: select
+    proxies:
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: Telegram
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: Game
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Game.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+      - DIRECT
+  - name: Google
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Google_Search.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: GLOBAL
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Global.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: Cold Nodes
+    icon: https://raw.githubusercontent.com/shindgewongxj/WHATSINStash/master/icon/select.png
+    include-all: true
+    filter: (?i)^(?:(?!(香港|HK|🇭🇰|台湾|台灣|TW|🇹🇼|台北|Taipei|日本|JP|🇯🇵|Japan|韩国|韓国|KR|🇰🇷|Korea|新加坡|狮城|獅城|SG|🇸🇬|Singapore|美国|美國|US|USA|U\.S\.A\.|United\s+States(?:\s+of\s+America)?|America|American|🇺🇸|波特兰|Portland|达拉斯|Dallas|俄勒冈|Oregon|凤凰城|Phoenix|费利蒙|Fremont|硅谷|Silicon\s+Valley|拉斯维加斯|Las\s+Vegas|洛杉矶|Los\s+Angeles|圣何塞|San\s+Jose|圣克拉拉|Santa\s+Clara|西雅图|Seattle|芝加哥|Chicago)).)*$
+    type: select
+  - name: Hot Nodes
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
+    include-all: true
+    filter: (?i)(?<![A-Za-z0-9])(?:香港|HK|🇭🇰|台湾|台灣|TW|🇹🇼|台北|Taipei|日本|JP|🇯🇵|Japan|韩国|韓国|KR|🇰🇷|Korea|新加坡|狮城|獅城|SG|🇸🇬|Singapore|美国|美國|US|USA|U\.S\.A\.|United\s+States(?:\s+of\s+America)?|America|American|🇺🇸|波特兰|Portland|达拉斯|Dallas|俄勒冈|Oregon|凤凰城|Phoenix|费利蒙|Fremont|硅谷|Silicon\s+Valley|拉斯维加斯|Las\s+Vegas|洛杉矶|Los\s+Angeles|圣何塞|San\s+Jose|圣克拉拉|Santa\s+Clara|西雅图|Seattle|芝加哥|Chicago)(?![A-Za-z0-9])
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: HongKong Nodes
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
+    include-all: true
+    filter: (?=.*(港|HK|(?i)Hong|🇭🇰))^((?!(台|日|韩|新|美)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Taiwan Nodes
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
+    include-all: true
+    filter: (?=.*(台|TW|(?i)Taiwan|(?i)Taipei))^((?!(港|日|韩|新|美)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Japan Nodes
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
+    include-all: true
+    filter: (?=.*(日|JP|(?i)Japan|🇯🇵))^((?!(港|台|韩|新|美|尼日利亚)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Korea Nodes
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png
+    include-all: true
+    filter: (?=.*(韩|KR|(?i)Korea|🇰🇷))^((?!(港|台|日|新|美)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Singapore Nodes
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
+    include-all: true
+    filter: (?i)(?=.*(?:新加坡|狮城|獅城|\bSG\b|Singapore|🇸🇬))^(?:(?!(港|台|日|韩|美|墨西哥|西兰|萊昂)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: American Nodes
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
+    include-all: true
+    filter: (?i)(?=.*(?:美国|美國|\bUS\b|USA|U\.S\.A?|\bUnited\s+States(?:\s+of\s+America)?\b|States|America|American|🇺🇸|波特兰|Portland|达拉斯|Dallas|俄勒冈|Oregon|凤凰城|Phoenix|费利蒙|Fremont|硅谷|Silicon\s+Valley|拉斯维加斯|Las\s+Vegas|洛杉矶|Los\s+Angeles|圣何塞|San\s+Jose|圣克拉拉|Santa\s+Clara|西雅图|Seattle|芝加哥|Chicago))^(?:(?!(港|台|日|韩|新)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: India Nodes
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/India.png
+    include-all: true
+    filter: (?i)(?=.*(?:印度|india|🇮🇳))^(?:(?!(印度尼西亚|Indonesia|indonesia)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Streaming Nodes
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Streaming!CN.png
+    include-all: true
+    filter: (?i)(stream|解锁|奈飞|网飞|Netflix|NF|Disney\+?|DSNP|HBO(\s?Max)?|HMAX|Prime(\s?Video)?|AMZN|Apple\s?TV\+?|ATV|YouTube|YT|Spotify|SPOT|Paramount\+?|P\+|Peacock|Hulu)
+    type: url-test
+    interval: 300
+    tolerance: 50
+
+rule-providers:
+  # 局域网地址，优先直连
+  LocalAreaNetwork:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.yaml
+    path: ./ruleset/Lan.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 显式直连修正
+  DirectFix:
+    url: https://raw.githubusercontent.com/halfstack-w/rule-supplement/refs/heads/main/qx/DirectFix.list
+    path: ./ruleset/DirectFix.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  # 显式代理修正
+  ProxyFix:
+    url: https://raw.githubusercontent.com/halfstack-w/rule-supplement/refs/heads/main/qx/ProxyFix.list
+    path: ./ruleset/ProxyFix.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  # 通用直连白名单
+  Direct:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Direct/Direct.yaml
+    path: ./ruleset/Direct.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 完整广告规则保留备用；默认仅启用轻量版，减少误拦截。
+  # 轻量广告过滤
+  AdvertisingLite:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AdvertisingLite/AdvertisingLite_Classical.yaml
+    path: ./ruleset/AdvertisingLite_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 完整广告过滤，匹配规则默认注释保留备用
+  Advertising:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Advertising/Advertising_Classical.yaml
+    path: ./ruleset/Advertising_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 国内媒体直连
+  ChinaMedia:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMedia/ChinaMedia.yaml
+    path: ./ruleset/ChinaMedia.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # OpenAI / ChatGPT 专用 AI 分流
+  OpenAI:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.yaml
+    path: ./ruleset/OpenAI.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Claude 专用 AI 分流
+  Claude:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.yaml
+    path: ./ruleset/Claude.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Anthropic 厂商域名补充
+  Anthropic:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Anthropic/Anthropic.yaml
+    path: ./ruleset/Anthropic.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Gemini 专用 AI 分流
+  Gemini:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.yaml
+    path: ./ruleset/Gemini.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Copilot 专用 AI 分流，优先于微软规则
+  Copilot:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.yaml
+    path: ./ruleset/Copilot.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Spotify 独立音乐策略
+  Spotify:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Spotify/Spotify.yaml
+    path: ./ruleset/Spotify.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Telegram 独立通信策略
+  Telegram:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Telegram/Telegram.yaml
+    path: ./ruleset/Telegram.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 国际媒体集合，已覆盖 YouTube、Netflix
+  GlobalMedia:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GlobalMedia/GlobalMedia_Classical.yaml
+    path: ./ruleset/GlobalMedia_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 国内域名集合，直连优先于通用游戏和 Google
+  ChinaMaxDomain:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMax/ChinaMax_Domain.yaml
+    path: ./ruleset/ChinaMax_Domain.yaml
+    behavior: domain
+    interval: 86400
+    format: yaml
+    type: http
+  # Steam 国内下载直连
+  SteamCN:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/SteamCN/SteamCN.yaml
+    path: ./ruleset/SteamCN.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Discord 游戏社区，使用游戏策略
+  Discord:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.yaml
+    path: ./ruleset/Discord.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Xbox 游戏服务，优先于微软直连
+  Xbox:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Xbox/Xbox.yaml
+    path: ./ruleset/Xbox.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Steam 国际服务
+  Steam:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Steam/Steam.yaml
+    path: ./ruleset/Steam.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Epic 游戏平台
+  Epic:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Epic/Epic.yaml
+    path: ./ruleset/Epic.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # EA / Origin 游戏平台
+  Origin:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Origin/Origin.yaml
+    path: ./ruleset/Origin.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Ubisoft Connect 游戏平台
+  Ubisoft:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Ubisoft/Ubisoft.yaml
+    path: ./ruleset/Ubisoft.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Battle.net 暴雪游戏平台
+  Battle:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Battle/Battle.yaml
+    path: ./ruleset/Battle.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Sony / PlayStation 游戏平台
+  Sony:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Sony/Sony.yaml
+    path: ./ruleset/Sony.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Nintendo 游戏平台
+  Nintendo:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Nintendo/Nintendo.yaml
+    path: ./ruleset/Nintendo.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Google 服务独立策略
+  Google:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Google/Google.yaml
+    path: ./ruleset/Google.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # GitHub 代理，优先于微软直连
+  GitHub:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/GitHub/GitHub.yaml
+    path: ./ruleset/GitHub.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 微软服务默认直连
+  Microsoft:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Microsoft/Microsoft.yaml
+    path: ./ruleset/Microsoft.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 苹果服务默认直连
+  Apple:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Apple/Apple_Classical.yaml
+    path: ./ruleset/Apple_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 通用境外代理集合，放在国内直连规则之后
+  Global:
+    url: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Global/Global_Classical.yaml
+    path: ./ruleset/Global_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+
+rules:
+  # 局域网优先直连，随后应用显式分流修正。
+  - "RULE-SET,LocalAreaNetwork,DIRECT"
+  - "RULE-SET,DirectFix,DIRECT"
+  - "RULE-SET,ProxyFix,GLOBAL"
+  # 通用直连白名单含部分 Google 下载/推送域名，优先于服务代理规则。
+  - "RULE-SET,Direct,DIRECT"
+  # 广告过滤：完整规则默认关闭，需要时取消 Advertising 匹配规则的注释。
+  - "RULE-SET,AdvertisingLite,REJECT"
+  # - "RULE-SET,Advertising,REJECT"
+  # 国内媒体直连；Spotify 独立，其余境外媒体共用国际媒体分组。
+  - "RULE-SET,ChinaMedia,DIRECT"
+  # AI 专用策略优先于通用 Google、微软规则。
+  - "RULE-SET,OpenAI,AIGC"
+  - "RULE-SET,Claude,AIGC"
+  # Anthropic 厂商域名补充，沿用 AI 策略。
+  - "RULE-SET,Anthropic,AIGC"
+  - "RULE-SET,Gemini,AIGC"
+  - "RULE-SET,Copilot,AIGC"
+  - "RULE-SET,Spotify,Spotify"
+  - "RULE-SET,Telegram,Telegram"
+  # GlobalMedia 已覆盖 YouTube、Netflix，统一分流，避免重复加载规则。
+  - "RULE-SET,GlobalMedia,GlobalMedia"
+  # 国内域名优先于宽泛的游戏、Google 规则；AI、媒体、电报仍保持专用策略。
+  - "RULE-SET,ChinaMaxDomain,DIRECT"
+  # Steam 国内下载直连，其余游戏平台使用独立游戏策略。
+  - "RULE-SET,SteamCN,DIRECT"
+  # Discord 游戏社区与 Xbox 使用游戏出口；Xbox 优先于微软直连。
+  - "RULE-SET,Discord,Game"
+  - "RULE-SET,Xbox,Game"
+  - "RULE-SET,Steam,Game"
+  - "RULE-SET,Epic,Game"
+  - "RULE-SET,Origin,Game"
+  - "RULE-SET,Ubisoft,Game"
+  - "RULE-SET,Battle,Game"
+  - "RULE-SET,Sony,Game"
+  - "RULE-SET,Nintendo,Game"
+  - "RULE-SET,Google,Google"
+  # GitHub and Copilot must precede the broad Microsoft direct rule.
+  - "RULE-SET,GitHub,GLOBAL"
+  # 微软、苹果默认直连；GitHub 和 Copilot 已在前方单独分流。
+  - "RULE-SET,Microsoft,DIRECT"
+  - "RULE-SET,Apple,DIRECT"
+  # 国内 IP 兜底放在服务规则之后；不加 no-resolve，以覆盖未收录的国内域名。
+  - "GEOIP,CN,DIRECT"
+  # 通用境外代理规则；未收录请求最终也交给 GLOBAL。
+  - "RULE-SET,Global,GLOBAL"
+  - "MATCH,GLOBAL"
