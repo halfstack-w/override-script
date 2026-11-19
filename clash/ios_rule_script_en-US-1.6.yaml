@@ -1,0 +1,474 @@
+proxy-groups:
+  - name: Spotify
+    icon: https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Color/Spotify.png
+    type: select
+    proxies:
+      - India Nodes
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: Telegram
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Telegram.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: YouTube
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/YouTube.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+      - Streaming Nodes
+  - name: Netflix
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Netflix.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+      - Streaming Nodes
+  - name: GlobalMedia
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/ForeignMedia.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+      - Streaming Nodes
+  - name: AIGC
+    icon: https://cdn.jsdelivr.net/gh/Orz-3/mini@master/Color/OpenAI.png
+    type: select
+    proxies:
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: Game
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Game.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+      - DIRECT
+  - name: Google
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Google_Search.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: Microsoft
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Microsoft.png
+    type: select
+    proxies:
+      - DIRECT
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: Apple
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png
+    type: select
+    proxies:
+      - DIRECT
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  # - name: 全球加速
+  #   icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Direct.png
+  #   type: select
+  #   proxies:
+  #     - Hot Nodes
+  #     - Cold Nodes
+  #     - HongKong Nodes
+  #     - Taiwan Nodes
+  #     - Japan Nodes
+  #     - Korea Nodes
+  #     - Singapore Nodes
+  #     - American Nodes
+  - name: GLOBAL
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Global.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+  - name: Final
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Final.png
+    type: select
+    proxies:
+      - Hot Nodes
+      - Cold Nodes
+      - HongKong Nodes
+      - Taiwan Nodes
+      - Japan Nodes
+      - Korea Nodes
+      - Singapore Nodes
+      - American Nodes
+      - DIRECT
+  - name: Cold Nodes
+    icon: https://cdn.jsdelivr.net/gh/shindgewongxj/WHATSINStash@master/icon/select.png
+    include-all: true
+    filter: (?i)^(?:(?!(香港|HK|🇭🇰|台湾|台灣|TW|🇹🇼|台北|Taipei|日本|JP|🇯🇵|Japan|韩国|韓国|KR|🇰🇷|Korea|新加坡|狮城|獅城|SG|🇸🇬|Singapore|美国|美國|US|USA|U\.S\.A\.|United\s+States(?:\s+of\s+America)?|America|American|🇺🇸|波特兰|Portland|达拉斯|Dallas|俄勒冈|Oregon|凤凰城|Phoenix|费利蒙|Fremont|硅谷|Silicon\s+Valley|拉斯维加斯|Las\s+Vegas|洛杉矶|Los\s+Angeles|圣何塞|San\s+Jose|圣克拉拉|Santa\s+Clara|西雅图|Seattle|芝加哥|Chicago)).)*$
+    type: select
+  - name: Hot Nodes
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Auto.png
+    include-all: true
+    filter: (?i)(?<![A-Za-z0-9])(?:香港|HK|🇭🇰|台湾|台灣|TW|🇹🇼|台北|Taipei|日本|JP|🇯🇵|Japan|韩国|韓国|KR|🇰🇷|Korea|新加坡|狮城|獅城|SG|🇸🇬|Singapore|美国|美國|US|USA|U\.S\.A\.|United\s+States(?:\s+of\s+America)?|America|American|🇺🇸|波特兰|Portland|达拉斯|Dallas|俄勒冈|Oregon|凤凰城|Phoenix|费利蒙|Fremont|硅谷|Silicon\s+Valley|拉斯维加斯|Las\s+Vegas|洛杉矶|Los\s+Angeles|圣何塞|San\s+Jose|圣克拉拉|Santa\s+Clara|西雅图|Seattle|芝加哥|Chicago)(?![A-Za-z0-9])
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: HongKong Nodes
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Hong_Kong.png
+    include-all: true
+    filter: (?=.*(港|HK|(?i)Hong|🇭🇰))^((?!(台|日|韩|新|美)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Taiwan Nodes
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Taiwan.png
+    include-all: true
+    filter: (?=.*(台|TW|(?i)Taiwan|(?i)Taipei))^((?!(港|日|韩|新|美)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Japan Nodes
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Japan.png
+    include-all: true
+    filter: (?=.*(日|JP|(?i)Japan|🇯🇵))^((?!(港|台|韩|新|美|尼日利亚)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Korea Nodes
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Korea.png
+    include-all: true
+    filter: (?=.*(韩|KR|(?i)Korea|🇰🇷))^((?!(港|台|日|新|美)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Singapore Nodes
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Singapore.png
+    include-all: true
+    filter: (?i)(?=.*(?:新加坡|狮城|獅城|\bSG\b|Singapore|🇸🇬))^(?:(?!(港|台|日|韩|美|墨西哥|西兰|萊昂)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: American Nodes
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_States.png
+    include-all: true
+    filter: (?i)(?=.*(?:美国|美國|\bUS\b|USA|U\.S\.A?|\bUnited\s+States(?:\s+of\s+America)?\b|States|America|American|🇺🇸|波特兰|Portland|达拉斯|Dallas|俄勒冈|Oregon|凤凰城|Phoenix|费利蒙|Fremont|硅谷|Silicon\s+Valley|拉斯维加斯|Las\s+Vegas|洛杉矶|Los\s+Angeles|圣何塞|San\s+Jose|圣克拉拉|Santa\s+Clara|西雅图|Seattle|芝加哥|Chicago))^(?:(?!(港|台|日|韩|新)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: India Nodes
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/India.png
+    include-all: true
+    filter: (?i)(?=.*(?:印度|india|🇮🇳))^(?:(?!(印度尼西亚|Indonesia|indonesia)).)*$
+    type: url-test
+    interval: 300
+    tolerance: 50
+  - name: Streaming Nodes
+    icon: https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Streaming!CN.png
+    include-all: true
+    filter: (?i)(stream|解锁|奈飞|网飞|Netflix|NF|Disney\+?|DSNP|HBO(\s?Max)?|HMAX|Prime(\s?Video)?|AMZN|Apple\s?TV\+?|ATV|YouTube|YT|Spotify|SPOT|Paramount\+?|P\+|Peacock|Hulu)
+    type: url-test
+    interval: 300
+    tolerance: 50
+
+rule-providers:
+  DirectFix:
+    # url: https://cdn.jsdelivr.net/gh/halfstack-w/rule-supplement@refs/heads/main/qx/DirectFix.list
+    url: https://raw.githubusercontent.com/halfstack-w/rule-supplement/refs/heads/main/qx/DirectFix.list
+    path: ./ruleset/DirectFix.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  ProxyFix:
+    # url: https://cdn.jsdelivr.net/gh/halfstack-w/rule-supplement@refs/heads/main/qx/ProxyFix.list
+    url: https://raw.githubusercontent.com/halfstack-w/rule-supplement/refs/heads/main/qx/ProxyFix.list
+    path: ./ruleset/ProxyFix.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  LocalAreaNetwork:
+    url: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/refs/heads/master/Clash/LocalAreaNetwork.list
+    path: ./ruleset/LocalAreaNetwork.list
+    behavior: classical
+    interval: 86400
+    format: text
+    type: http
+  Direct:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Direct/Direct.yaml
+    path: ./ruleset/Direct.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  AdvertisingLite:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/AdvertisingLite/AdvertisingLite_Classical.yaml
+    path: ./ruleset/AdvertisingLite_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Advertising:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Advertising/Advertising_Classical.yaml
+    path: ./ruleset/Advertising_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Spotify:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Spotify/Spotify.yaml
+    path: ./ruleset/Spotify.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Telegram:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Telegram/Telegram.yaml
+    path: ./ruleset/Telegram.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  YouTube:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/YouTube/YouTube.yaml
+    path: ./ruleset/YouTube.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Netflix:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Netflix/Netflix_Classical.yaml
+    path: ./ruleset/Netflix_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  ChinaMedia:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/ChinaMedia/ChinaMedia.yaml
+    path: ./ruleset/ChinaMedia.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  GlobalMedia:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/GlobalMedia/GlobalMedia_Classical.yaml
+    path: ./ruleset/GlobalMedia_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  OpenAI:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/OpenAI/OpenAI.yaml
+    path: ./ruleset/OpenAI.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Claude:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Claude/Claude.yaml
+    path: ./ruleset/Claude.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Gemini:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Gemini/Gemini.yaml
+    path: ./ruleset/Gemini.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Copilot:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Copilot/Copilot.yaml
+    path: ./ruleset/Copilot.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  SteamCN:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/SteamCN/SteamCN.yaml
+    path: ./ruleset/SteamCN.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Steam:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Steam/Steam.yaml
+    path: ./ruleset/Steam.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Epic:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Epic/Epic.yaml
+    path: ./ruleset/Epic.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # EA / Origin / EA App
+  Origin:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Origin/Origin.yaml
+    path: ./ruleset/Origin.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Ubisoft Connect（育碧）
+  Ubisoft:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Ubisoft/Ubisoft.yaml
+    path: ./ruleset/Ubisoft.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # Battle.net（暴雪）
+  Battle:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Battle/Battle.yaml
+    path: ./ruleset/Battle.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 索尼
+  Sony:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Sony/Sony.yaml
+    path: ./ruleset/Sony.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  # 任天堂
+  Nintendo:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Nintendo/Nintendo.yaml
+    path: ./ruleset/Nintendo.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Google:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Google/Google.yaml
+    path: ./ruleset/Google.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Microsoft:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Microsoft/Microsoft.yaml
+    path: ./ruleset/Microsoft.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Apple:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Apple/Apple_Classical.yaml
+    path: ./ruleset/Apple_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  Global:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Global/Global_Classical.yaml
+    path: ./ruleset/Global_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+  China:
+    url: https://cdn.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/China/China_Classical.yaml
+    path: ./ruleset/China_Classical.yaml
+    behavior: classical
+    interval: 86400
+    format: yaml
+    type: http
+
+rules:
+  - "RULE-SET,DirectFix,DIRECT"
+  - "RULE-SET,ProxyFix,GLOBAL"
+  # - "RULE-SET,LocalAreaNetwork,DIRECT"
+  - "RULE-SET,Direct,DIRECT"
+  - "RULE-SET,AdvertisingLite,REJECT"
+  # - "RULE-SET,Advertising,REJECT"
+  - "RULE-SET,ChinaMedia,DIRECT"
+  - "RULE-SET,Spotify,Spotify"
+  - "RULE-SET,Telegram,Telegram"
+  - "RULE-SET,YouTube,YouTube"
+  - "RULE-SET,Netflix,Netflix"
+  - "RULE-SET,GlobalMedia,GlobalMedia"
+  - "RULE-SET,OpenAI,AIGC"
+  - "RULE-SET,Claude,AIGC"
+  - "RULE-SET,Gemini,AIGC"
+  - "RULE-SET,Copilot,AIGC"
+  - "RULE-SET,SteamCN,DIRECT"
+  - "RULE-SET,Steam,Game"
+  - "RULE-SET,Epic,Game"
+  - "RULE-SET,Origin,Game"
+  - "RULE-SET,Ubisoft,Game"
+  - "RULE-SET,Battle,Game"
+  - "RULE-SET,Sony,Game"
+  - "RULE-SET,Nintendo,Game"
+  - "RULE-SET,China,DIRECT"
+  - "RULE-SET,Google,Google"
+  - "RULE-SET,Microsoft,Microsoft"
+  - "RULE-SET,Apple,Apple"
+  - "RULE-SET,Global,GLOBAL"
+  - "MATCH,Final"
