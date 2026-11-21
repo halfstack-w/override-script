@@ -1,12 +1,24 @@
 # Clash override configuration
-# Version: 1.6.7
+# Version: 1.6.8
 # Author: wanghewei
-# Updated: 2026-11-19
+# Updated: 2026-11-21
 # Rule source: https://github.com/blackmatrix7/ios_rule_script
 # Routing: LAN / overrides -> services -> China domains / IPs -> Global -> MATCH
 
 # 策略组：保留媒体、AI、电报、游戏、Google 的独立出口选择。
 proxy-groups:
+  - name: 电报消息
+    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
+    type: select
+    proxies:
+      - 热门节点
+      - 冷门节点
+      - 香港节点
+      - 台湾节点
+      - 日本节点
+      - 韩国节点
+      - 狮城节点
+      - 美国节点
   - name: 田声音乐
     icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Spotify.png
     type: select
@@ -37,18 +49,6 @@ proxy-groups:
     icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/OpenAI.png
     type: select
     proxies:
-      - 台湾节点
-      - 日本节点
-      - 韩国节点
-      - 狮城节点
-      - 美国节点
-  - name: 电报消息
-    icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
-    type: select
-    proxies:
-      - 热门节点
-      - 冷门节点
-      - 香港节点
       - 台湾节点
       - 日本节点
       - 韩国节点
