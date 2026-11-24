@@ -1,12 +1,24 @@
 # Clash override configuration
-# Version: 1.6.8
+# Version: 1.6.9
 # Author: wanghewei
-# Updated: 2026-11-21
+# Updated: 2026-11-24
 # Rule source: https://github.com/blackmatrix7/ios_rule_script
 # Routing: LAN / overrides -> services -> China domains / IPs -> Global -> MATCH
 
 # 策略组：保留媒体、AI、电报、游戏、Google 的独立出口选择。
 proxy-groups:
+# Common proxy-group options (comment-only example; uncomment/adapt to use):
+# - name: Example                         # Required: group name referenced by rules/proxies.
+#   type: select                         # select | url-test | fallback | load-balance.
+#   proxies: [DIRECT, GLOBAL]            # Members: proxy names, other groups, DIRECT, REJECT.
+#   include-all: true                    # true/false; include all proxy nodes before filtering.
+#   filter: '(?i)HK|Hong Kong'           # Regular expression for matching node names.
+#   url: https://www.gstatic.com/generate_204  # Health-check URL for url-test/fallback/load-balance.
+#   interval: 300                        # Health-check interval in seconds; positive integer.
+#   tolerance: 50                        # url-test switch tolerance in milliseconds.
+#   empty-fallback: REJECT               # Proxy name used when the group has no members; e.g. DIRECT/REJECT.
+#   hidden: false                        # true/false; hide/show this group in supported clients.
+#   icon: https://example.com/icon.png   # Optional group icon URL.
   - name: Telegram
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
     type: select
@@ -96,6 +108,7 @@ proxy-groups:
     include-all: true
     filter: (?i)^(?:(?!(香港|HK|🇭🇰|台湾|台灣|TW|🇹🇼|台北|Taipei|日本|JP|🇯🇵|Japan|韩国|韓国|KR|🇰🇷|Korea|新加坡|狮城|獅城|SG|🇸🇬|Singapore|美国|美國|US|USA|U\.S\.A\.|United\s+States(?:\s+of\s+America)?|America|American|🇺🇸|波特兰|Portland|达拉斯|Dallas|俄勒冈|Oregon|凤凰城|Phoenix|费利蒙|Fremont|硅谷|Silicon\s+Valley|拉斯维加斯|Las\s+Vegas|洛杉矶|Los\s+Angeles|圣何塞|San\s+Jose|圣克拉拉|Santa\s+Clara|西雅图|Seattle|芝加哥|Chicago)).)*$
     type: select
+    empty-fallback: REJECT
   - name: Hot Nodes
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
     include-all: true
@@ -103,6 +116,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: HongKong Nodes
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
     include-all: true
@@ -110,6 +124,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: Taiwan Nodes
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
     include-all: true
@@ -117,6 +132,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: Japan Nodes
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
     include-all: true
@@ -124,6 +140,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: Korea Nodes
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png
     include-all: true
@@ -131,6 +148,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: Singapore Nodes
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
     include-all: true
@@ -138,6 +156,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: American Nodes
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
     include-all: true
@@ -145,6 +164,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: India Nodes
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/India.png
     include-all: true
@@ -152,6 +172,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: Streaming Nodes
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Streaming!CN.png
     include-all: true
@@ -160,6 +181,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
 
+    empty-fallback: REJECT
 rule-providers:
   # 局域网地址，优先直连
   LocalAreaNetwork:

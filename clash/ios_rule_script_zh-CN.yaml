@@ -1,12 +1,24 @@
 # Clash override configuration
-# Version: 1.6.8
+# Version: 1.6.9
 # Author: wanghewei
-# Updated: 2026-11-21
+# Updated: 2026-11-24
 # Rule source: https://github.com/blackmatrix7/ios_rule_script
 # Routing: LAN / overrides -> services -> China domains / IPs -> Global -> MATCH
 
 # 策略组：保留媒体、AI、电报、游戏、Google 的独立出口选择。
 proxy-groups:
+# 常用策略组配置项（仅注释示例；取消注释并按需修改后可用）：
+# - name: 示例策略组                       # 必填：策略组名称，可被规则或其他策略组引用。
+#   type: select                         # 常用类型：select 手动选择；url-test 自动测速；fallback 故障转移；load-balance 负载均衡。
+#   proxies: [DIRECT, GLOBAL]            # 成员：节点名、其他策略组，或 DIRECT、REJECT。
+#   include-all: true                    # true/false：是否纳入所有代理节点，再由 filter 筛选。
+#   filter: '(?i)HK|Hong Kong'           # 正则表达式，用于筛选节点名称。
+#   url: https://www.gstatic.com/generate_204  # url-test/fallback/load-balance 的健康检查地址。
+#   interval: 300                        # 健康检查间隔，单位秒，正整数。
+#   tolerance: 50                        # url-test 切换容差，单位毫秒。
+#   empty-fallback: REJECT               # 策略组为空时使用的代理名称，例如 DIRECT 或 REJECT。
+#   hidden: false                        # true/false：在支持的客户端中隐藏/显示此组。
+#   icon: https://example.com/icon.png   # 可选：策略组图标地址。
   - name: 电报消息
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png
     type: select
@@ -96,6 +108,7 @@ proxy-groups:
     include-all: true
     filter: (?i)^(?:(?!(香港|HK|🇭🇰|台湾|台灣|TW|🇹🇼|台北|Taipei|日本|JP|🇯🇵|Japan|韩国|韓国|KR|🇰🇷|Korea|新加坡|狮城|獅城|SG|🇸🇬|Singapore|美国|美國|US|USA|U\.S\.A\.|United\s+States(?:\s+of\s+America)?|America|American|🇺🇸|波特兰|Portland|达拉斯|Dallas|俄勒冈|Oregon|凤凰城|Phoenix|费利蒙|Fremont|硅谷|Silicon\s+Valley|拉斯维加斯|Las\s+Vegas|洛杉矶|Los\s+Angeles|圣何塞|San\s+Jose|圣克拉拉|Santa\s+Clara|西雅图|Seattle|芝加哥|Chicago)).)*$
     type: select
+    empty-fallback: REJECT
   - name: 热门节点
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Auto.png
     include-all: true
@@ -103,6 +116,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: 香港节点
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png
     include-all: true
@@ -110,6 +124,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: 台湾节点
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taiwan.png
     include-all: true
@@ -117,6 +132,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: 日本节点
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png
     include-all: true
@@ -124,6 +140,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: 韩国节点
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Korea.png
     include-all: true
@@ -131,6 +148,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: 狮城节点
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png
     include-all: true
@@ -138,6 +156,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: 美国节点
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png
     include-all: true
@@ -145,6 +164,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: 印度节点
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/India.png
     include-all: true
@@ -152,6 +172,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
+    empty-fallback: REJECT
   - name: 流媒体节点
     icon: https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Streaming!CN.png
     include-all: true
@@ -159,7 +180,7 @@ proxy-groups:
     type: url-test
     interval: 300
     tolerance: 50
-
+    empty-fallback: REJECT
 rule-providers:
   # 局域网地址，优先直连
   LocalAreaNetwork:
