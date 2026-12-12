@@ -1,5 +1,14 @@
 /**
- * 基于 Keywos 2024-04-05 版本；独立优化版
+ * @name rename.optimized.js
+ * @description Sub-Store 节点批量重命名
+ * @maintainer halfstack-w
+ * @repository https://github.com/halfstack-w/override-script
+ * @version 1.0.0
+ * @date 2026-12-12
+ * @updated 2026-12-12
+ */
+
+/**
  * 用法：Sub-Store 脚本操作添加
  * rename.js 以下是此脚本支持的参数，必须以 # 为开头多个参数使用"&"连接，参考上述地址为例使用参数。 禁用缓存url#noCache
  *
@@ -29,7 +38,7 @@
  *** 保留参数
  * [blkey=iplc+gpt+NF+IPLC] 用+号添加多个关键词 保留节点名的自定义字段 需要区分大小写!
  * 如果需要修改 保留的关键词 替换成别的 可以用 > 分割 例如 [#blkey=GPT>新名字+其他关键词] 这将把【GPT】替换成【新名字】
- * 例如      https://raw.githubusercontent.com/Keywos/rule/main/rename.js#flag&blkey=GPT>新名字+NF
+ * 例如      https://raw.githubusercontent.com/halfstack-w/override-script/main/sub-store-scripts/rename.optimized.js#flag&blkey=GPT>新名字+NF
  * [blgd]   保留: 家宽 IPLC ˣ² 等
  * [bl]     正则匹配保留 [0.1x, x0.2, 6x ,3倍]等标识
  * [nx]     保留1倍率与不显示倍率的
@@ -234,3 +243,12 @@ function operator(pro) {
   if (debug && typeof console !== "undefined") console.log("rename: "+pro.length+" -> "+result.length);
   return key ? result.filter(p=>!keyb.test(p.name)) : result;
 }
+
+/**
+ * 优化来源与原作者说明
+ * 原作者：Keywos
+ * 基于 rename.js 2024-04-05 15:30:15 版本优化。
+ * 原仓库：https://github.com/Keywos/rule
+ * 备份来源：https://github.com/yaney01/Keywos/blob/main/rename.js
+ * 本仓库原版：https://github.com/halfstack-w/override-script/blob/main/sub-store-scripts/rename.js
+ */
