@@ -4,6 +4,8 @@
  * @source https://github.com/xream/scripts/blob/main/surge/modules/sub-store-scripts/sub-info/sum.js
  * @reference https://zhetengsha.eu.org/blog/posts/3070
  * @maintainer halfstack-w (备份维护)
+ * @version 2026-03-12
+ * @sourceCommit c36967c6c6ee6ebe1af3e39599efac495c6c7e11
  * @note 保留备份时的原始逻辑，原版未标注版本号。
  */
 
