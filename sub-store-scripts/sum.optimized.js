@@ -1,4 +1,14 @@
-// 基于原 sum.js：合并组合订阅流量，仅做加法。
+/**
+ * @name sum.optimized.js
+ * @description Sub-Store 组合订阅流量统计合并
+ * @maintainer halfstack-w
+ * @repository https://github.com/halfstack-w/override-script
+ * @version 1.0.0
+ * @date 2026-12-12
+ * @updated 2026-12-12
+ */
+
+// 合并组合订阅流量，仅做加法。
 // 保留旧版 collections 写入和 >= 2.20.69 实时响应头。
 // 参数 concurrency=4（默认），可设为 1~8；debug 输出统计。
 async function operator(proxies = [], targetPlatform, context) {
@@ -135,3 +145,11 @@ async function operator(proxies = [], targetPlatform, context) {
   }
   return proxies;
 }
+
+/**
+ * 优化来源与原作者说明
+ * 基于本仓库原始 sum.js 优化，原作者及具体版本日期未在原文件中标注。
+ * 原版：https://github.com/halfstack-w/override-script/blob/main/sub-store-scripts/sum.js
+ * 原版 blob SHA：4bc271ee13bed29fb4813db9415f48a3a019e850
+ * 原版说明：Sub-Store 后端 >= 2.20.69 支持实时流量响应头。
+ */
