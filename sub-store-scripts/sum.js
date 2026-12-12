@@ -1,3 +1,12 @@
+/**
+ * @name sum.js
+ * @author xream
+ * @source https://github.com/xream/scripts/blob/main/surge/modules/sub-store-scripts/sub-info/sum.js
+ * @reference https://zhetengsha.eu.org/blog/posts/3070
+ * @maintainer halfstack-w (备份维护)
+ * @note 保留备份时的原始逻辑，原版未标注版本号。
+ */
+
 // 合并组合订阅中单条订阅的流量 仅做流量加法
 // 旧版是拉取订阅的时候 去写入流量信息 所以可能是下一次才会在客户端里看到新的流量信息
 // 新版 后端 >= 2.20.69 是实时的
